@@ -1,0 +1,37 @@
+body {
+    margin: 1;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(to right, #c3cccc, #e0eaea );
+}
+
+.poster {
+   position: relative;
+   height: 320px;;
+   width: 560px; 
+   overflow: hidden;
+   border: 12px;
+   padding: 100px;
+   box-shadow: 1px 2px 6px rgba(0, 0, 0, 1);
+   background-image: url("back.jpg");
+}
+
+.heading {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    letter-spacing: 3px;
+    text-align: center;
+    top: 20px;
+}
+
+.author {
+  font-family: 'Courier New', Courier, monospace;
+  text-align: center;
+  font-size: 35px;
+}
+
+.bottom {
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}
